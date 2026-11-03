@@ -8843,7 +8843,7 @@ msgstr "Erőforrások"
 #. IDS_COLORSCHEME_RTF
 #: Merge.rc:5621
 msgid "Rich Text Format"
-msgstr ""
+msgstr "Rich Text formátum"
 
 #. IDS_COLORSCHEME_SH
 #: Merge.rc:5625
@@ -8854,17 +8854,17 @@ msgstr "Shell"
 #. IDS_AUTO_SYNTAX
 #: Merge.rc:5646
 msgid "Auto Syntax"
-msgstr ""
+msgstr "Automatikus szintaxis"
 
 #. IDS_APPLY_TO_THIS_PANE_ONLY
 #: Merge.rc:5647
 msgid "Apply to this pane only"
-msgstr ""
+msgstr "Alkalmazás csak erre a panelre"
 
 #. IDS_SYNTAX_PLAIN_TEXT
 #: Merge.rc:5648
 msgid "Plain Text"
-msgstr ""
+msgstr "Egyszerű szöveg"
 
 #. IDS_CLOSE_LEFT_TABS
 #: Merge.rc:5653
